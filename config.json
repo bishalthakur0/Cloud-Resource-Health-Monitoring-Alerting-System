@@ -1,0 +1,10 @@
+{
+    "aws_region": "us-east-1",
+    "instance_ids": [],
+    "thresholds": {
+        "cpu_percent": 80,
+        "disk_percent": 75,
+        "memory_percent": 80
+    },
+    "sns_topic_arn": "arn:aws:sns:us-east-1:123456789012:CloudHealthAlerts"
+}
